@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Git and GitHub</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap">
+    <style>
+        body {
+            font-family: 'Open Sans', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: #fff;
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 18px;
+            font-weight: 300;
+        }
+
+        section {
+            padding: 40px;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        h2 {
+            font-size: 24px;
+            font-weight: 600;
+            color: #3498db;
+            margin-top: 20px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        li::before {
+            content: "\2022";
+            font-weight: bold;
+            display: inline-block;
+            width: 20px;
+        }
+
+        .card-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .card {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px;
+            width: calc(33.33% - 40px);
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Align the streamline section */
+        .streamline {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .streamline ul {
+            display: inline-block;
+            text-align: left;
+        }
+
+        footer {
+            background-color: #888; /* grey background */
+            color: #fff;
+            padding: 10px 0;
+            text-align: center;
+            clear: both;
+        }
+
+        @media (max-width: 768px) {
+            .card {
+                width: calc(50% - 40px);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .card {
+                width: 100%;
+                margin: 10px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Git and GitHub</h1>
+        <p>Dive deep into Git and GitHub, two essential tools for developers</p>
+    </header>
+
+    <section>
+        <h2>What is Git?</h2>
+        <p>Git is a free, open-source version control system that helps you track changes to your code.</p>
+        <ul>
+            <li>Manage different versions of your code</li>
+            <li>Collaborate with others on a project</li>
+            <li>Revert to previous versions if needed</li>
+            <li>Branch and merge code changes</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>What is GitHub?</h2>
+        <p>GitHub is a web-based platform that hosts Git repositories.</p>
+        <ul>
+            <li>A central location for your code</li>
+            <li>Collaboration features for teams</li>
+            <li>Issue tracking and project management tools</li>
+            <li>A community for open-source projects</li>
+        </ul>
+
+        <h2>Key GitHub Features</h2>
+        <div class="card-container">
+            <div class="card">
+                <h3>Repositories</h3>
+                <p>Store project files, history, and metadata, and can be public or private</p>
+            </div>
+            <div class="card">
+                <h3>Pull Requests</h3>
+                <p>Propose and review code changes before merging</p>
+            </div>
+            <div class="card">
+                <h3>Issues</h3>
+                <p>Track bugs, tasks, and feature requests with discussion and organization tools</p>
+            </div>
+            <div class="card">
+                <h3>Code Review</h3>
+                <p>Ensures quality through feedback, approvals, and automated checks</p>
+            </div>
+        </div>
+
+        <div class="streamline">
+            <p>GitHub combines these features to streamline:</p>
+            <ul>
+                <li>Version control</li>
+                <li>Collaboration</li>
+                <li>Project management</li>
+            </ul>
+        </div>
+
+        <h2>Created By: John Michael Oliba</h2>
+        <ul>
+            <li><strong>Email:</strong> johnmicky1@gmail.com</li>
+            <li><strong>Interests:</strong> Making friends, research, travelling, watching documentaries</li>
+            <li><strong>My Future Plans:</strong> To be a senior DevOps Engineer offering solutions to different communities</li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>© 2025 JOHN MICHAEL OLIBA. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
